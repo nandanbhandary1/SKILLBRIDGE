@@ -246,28 +246,6 @@ pytest
 
 ---
 
-# 🚧 Current Status
-
-| Feature        | Status     |
-| -------------- | ---------- |
-| Authentication | ✅ Done     |
-| RBAC           | ✅ Done     |
-| Attendance     | ✅ Done     |
-| Monitoring     | ✅ Done     |
-| Tests          | ⚠️ Partial |
-| Deployment     | ❌ Not done |
-
----
-
-# 🔮 Future Improvements
-
-* Token revocation (Redis blacklist)
-* Refresh tokens
-* Full test coverage
-* Docker support
-* CI/CD pipeline
-
----
 
 # 📌 Notes
 
